@@ -1,0 +1,13 @@
+ultralytics>=8.0.0
+opencv-python
+numpy
+matplotlib
+seaborn
+pandas
+scikit-learn
+kaggle
+Pillow
+jupyter
+ipykernel
+tqdm
+PyYAML
